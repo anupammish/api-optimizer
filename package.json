@@ -1,0 +1,40 @@
+{
+  "name": "react-api-call-optimizer",                  
+  "version": "0.1.1",                   
+  "description": "A React hook to optimize API calls",
+  "main": "dist/api-optimizer.umd.js", 
+  "module": "dist/api-optimizer.es.js", 
+  "files": ["dist"],                    
+  "keywords": ["react", "hook", "api", "optimizer"],
+  "author": "anupam",
+  "license": "MIT",
+  "type": "module",
+  "peerDependencies": {                 
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "prepare": "vite build",            
+    "prepublishOnly": "npm run build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4",
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "globals": "^16.5.0"
+  }
+}
